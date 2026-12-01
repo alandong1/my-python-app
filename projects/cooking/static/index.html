@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>做饭</title>
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="back" href="../../">← 应用商店</a>
+    <h1>🍳 做饭</h1>
+  </header>
+
+  <main>
+    <!-- 列表页 -->
+    <section id="list-view">
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="搜索菜名或食材，例如：番茄" aria-label="搜索">
+        <button id="fav-only" class="chip" type="button" aria-pressed="false">★ 只看收藏</button>
+      </div>
+
+      <details class="pantry">
+        <summary>我有的食材 <span id="pantry-count"></span></summary>
+        <p class="hint">勾选家里已有的食材，列表会按「还缺几样」排序。盐、食用油、糖默认常备。</p>
+        <div id="pantry-options" class="pantry-options"></div>
+        <button id="pantry-clear" class="link" type="button">清空勾选</button>
+      </details>
+
+      <ul id="recipe-list" class="cards"></ul>
+      <p id="empty" class="empty" hidden>没有找到匹配的菜谱，换个关键词试试。</p>
+    </section>
+
+    <!-- 详情页 -->
+    <section id="detail-view" hidden>
+      <button id="back-to-list" class="link" type="button">← 返回列表</button>
+      <article id="detail"></article>
+    </section>
+  </main>
+
+  <script src="static/app.js"></script>
+</body>
+</html>
