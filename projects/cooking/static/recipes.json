@@ -1,0 +1,176 @@
+[
+  {
+    "id": "tomato-egg",
+    "name": "番茄炒蛋",
+    "icon": "🍅",
+    "minutes": 15,
+    "difficulty": "简单",
+    "ingredients": [
+      {"name": "番茄", "amount": "2 个"},
+      {"name": "鸡蛋", "amount": "3 个"},
+      {"name": "葱", "amount": "1 根"},
+      {"name": "盐", "amount": "适量"},
+      {"name": "糖", "amount": "半勺"},
+      {"name": "食用油", "amount": "适量"}
+    ],
+    "steps": [
+      "番茄切块，葱切段，鸡蛋打散加一小撮盐搅匀。",
+      "热锅倒油，蛋液下锅炒至七成熟盛出。",
+      "再加一点油，放番茄炒出汁，加半勺糖和一点盐调味。",
+      "倒回鸡蛋翻炒均匀，撒上葱段出锅。"
+    ]
+  },
+  {
+    "id": "garlic-bok-choy",
+    "name": "清炒小白菜",
+    "icon": "🥬",
+    "minutes": 10,
+    "difficulty": "简单",
+    "ingredients": [
+      {"name": "小白菜", "amount": "300 克"},
+      {"name": "蒜", "amount": "3 瓣"},
+      {"name": "盐", "amount": "适量"},
+      {"name": "食用油", "amount": "适量"}
+    ],
+    "steps": [
+      "小白菜洗净切段，蒜拍碎。",
+      "热锅冷油，爆香蒜末。",
+      "放入小白菜大火快炒，加盐翻匀，断生即可出锅。"
+    ]
+  },
+  {
+    "id": "kung-pao-chicken",
+    "name": "宫保鸡丁",
+    "icon": "🍗",
+    "minutes": 30,
+    "difficulty": "中等",
+    "ingredients": [
+      {"name": "鸡胸肉", "amount": "300 克"},
+      {"name": "花生米", "amount": "50 克"},
+      {"name": "干辣椒", "amount": "8 个"},
+      {"name": "葱", "amount": "1 根"},
+      {"name": "姜", "amount": "2 片"},
+      {"name": "蒜", "amount": "2 瓣"},
+      {"name": "淀粉", "amount": "1 勺"},
+      {"name": "生抽", "amount": "1 勺"},
+      {"name": "醋", "amount": "1 勺"},
+      {"name": "糖", "amount": "1 勺"},
+      {"name": "食用油", "amount": "适量"}
+    ],
+    "steps": [
+      "鸡胸肉切丁，加一点生抽和淀粉抓匀腌 10 分钟。",
+      "调一小碗汁：生抽、醋、糖、淀粉加少许水。",
+      "干辣椒剪段，葱姜蒜切末。",
+      "热油炸花生米至金黄，捞出备用。",
+      "油温中火，鸡丁滑炒至变色盛出。",
+      "底油爆香辣椒、葱姜蒜，倒入鸡丁和调好的汁快速翻炒，最后加花生米出锅。"
+    ]
+  },
+  {
+    "id": "mapo-tofu",
+    "name": "麻婆豆腐",
+    "icon": "🥘",
+    "minutes": 20,
+    "difficulty": "中等",
+    "ingredients": [
+      {"name": "嫩豆腐", "amount": "1 盒"},
+      {"name": "牛肉末", "amount": "100 克"},
+      {"name": "豆瓣酱", "amount": "1 勺"},
+      {"name": "花椒", "amount": "半勺"},
+      {"name": "葱", "amount": "1 根"},
+      {"name": "蒜", "amount": "2 瓣"},
+      {"name": "淀粉", "amount": "1 勺"},
+      {"name": "盐", "amount": "适量"},
+      {"name": "食用油", "amount": "适量"}
+    ],
+    "steps": [
+      "豆腐切块，放进加了盐的开水里焯 1 分钟捞出。",
+      "热油炒牛肉末至变色，加豆瓣酱炒出红油。",
+      "加葱蒜末和花椒，倒入适量水煮开。",
+      "放入豆腐小火煮 3 分钟，用水淀粉勾薄芡，撒葱花出锅。"
+    ]
+  },
+  {
+    "id": "seaweed-egg-soup",
+    "name": "紫菜蛋花汤",
+    "icon": "🥣",
+    "minutes": 10,
+    "difficulty": "简单",
+    "ingredients": [
+      {"name": "紫菜", "amount": "10 克"},
+      {"name": "鸡蛋", "amount": "1 个"},
+      {"name": "葱", "amount": "1 根"},
+      {"name": "盐", "amount": "适量"},
+      {"name": "香油", "amount": "几滴"}
+    ],
+    "steps": [
+      "紫菜撕小块放入碗中，葱切花。",
+      "水烧开后转小火，鸡蛋打散后沿锅边慢慢倒入，形成蛋花。",
+      "下紫菜，加盐调味，撒葱花和香油即可。"
+    ]
+  },
+  {
+    "id": "garlic-broccoli",
+    "name": "蒜蓉西兰花",
+    "icon": "🥦",
+    "minutes": 12,
+    "difficulty": "简单",
+    "ingredients": [
+      {"name": "西兰花", "amount": "1 个"},
+      {"name": "蒜", "amount": "5 瓣"},
+      {"name": "盐", "amount": "适量"},
+      {"name": "食用油", "amount": "适量"}
+    ],
+    "steps": [
+      "西兰花切小朵，用盐水浸泡 10 分钟后冲洗。",
+      "开水加少许盐和油，西兰花焯 1 分钟捞出沥干。",
+      "蒜末热油炒香，放入西兰花翻炒，加盐调味即可。"
+    ]
+  },
+  {
+    "id": "tomato-beef-stew",
+    "name": "番茄牛腩",
+    "icon": "🍲",
+    "minutes": 120,
+    "difficulty": "较难",
+    "ingredients": [
+      {"name": "牛腩", "amount": "500 克"},
+      {"name": "番茄", "amount": "3 个"},
+      {"name": "葱", "amount": "2 根"},
+      {"name": "姜", "amount": "3 片"},
+      {"name": "八角", "amount": "1 个"},
+      {"name": "冰糖", "amount": "10 克"},
+      {"name": "生抽", "amount": "2 勺"},
+      {"name": "老抽", "amount": "1 勺"},
+      {"name": "料酒", "amount": "1 勺"},
+      {"name": "食用油", "amount": "适量"}
+    ],
+    "steps": [
+      "牛腩切块，冷水下锅焯去血沫，捞出洗净。",
+      "热油炒香冰糖至焦糖色，放入牛腩翻炒上色。",
+      "加葱姜八角、料酒、生抽、老抽，加热水没过牛腩，小火炖 60 分钟。",
+      "番茄切块加入，继续炖 30 分钟，直到牛腩软烂，大火收汁即可。"
+    ]
+  },
+  {
+    "id": "scallion-noodles",
+    "name": "葱油拌面",
+    "icon": "🍜",
+    "minutes": 15,
+    "difficulty": "简单",
+    "ingredients": [
+      {"name": "面条", "amount": "200 克"},
+      {"name": "葱", "amount": "2 根"},
+      {"name": "生抽", "amount": "2 勺"},
+      {"name": "老抽", "amount": "半勺"},
+      {"name": "糖", "amount": "半勺"},
+      {"name": "食用油", "amount": "3 勺"},
+      {"name": "盐", "amount": "适量"}
+    ],
+    "steps": [
+      "葱切段，生抽、老抽、糖兑成酱汁。",
+      "煮面条，过凉水沥干，拌少许油防粘。",
+      "热油淋在葱段上，葱香逼出后，和酱汁一起拌进面里即可。"
+    ]
+  }
+]
